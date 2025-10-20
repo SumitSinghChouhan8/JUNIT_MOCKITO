@@ -20,7 +20,9 @@ public class ILoginMgmtServiceTestAnno {
     @Spy
     private  ILoginDAO loginDAOSpy;
 
-
+/*Note : In place of   MockitoAnnotations.openMocks(this) we can use @ExtendWith(MockitoExtension.class) above the class 
+    because it is class level annotaton*/
+    
     public ILoginMgmtServiceTestAnno() {
         MockitoAnnotations.openMocks(this);
     }
